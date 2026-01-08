@@ -100,7 +100,7 @@ variable "instance_type_validated" {
   description = "EC2 instance type with validation"
   type        = string
   default     = "t2.micro"
-  
+
   validation {
     condition     = contains(["t2.micro", "t2.small", "t3.micro"], var.instance_type_validated)
     error_message = "Instance type must be t2.micro, t2.small, or t3.micro"

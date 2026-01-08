@@ -5,7 +5,7 @@
 # Terraform configuration block
 terraform {
   required_version = ">= 1.0"
-  
+
   required_providers {
     aws = {
       source  = "hashicorp/aws"
@@ -18,7 +18,7 @@ terraform {
 # Uses AWS credentials configured locally (via aws configure or environment variables)
 provider "aws" {
   region = var.aws_region
-  
+
   # Default tags applied to all resources
   default_tags {
     tags = {

@@ -54,8 +54,8 @@ output "full_resource_name" {
 output "vpc_configuration" {
   description = "VPC configuration summary"
   value = {
-    cidr_block = var.vpc_cidr
-    region     = var.aws_region
+    cidr_block  = var.vpc_cidr
+    region      = var.aws_region
     environment = var.environment
   }
 }
@@ -64,7 +64,7 @@ output "vpc_configuration" {
 output "api_key_configured" {
   description = "Whether API key is set"
   value       = var.api_key != "" ? "Yes" : "No"
-  sensitive   = false
+  sensitive   = true
 }
 
 # Examples of resource outputs (commented since resources are commented)
